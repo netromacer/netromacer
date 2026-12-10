@@ -40,17 +40,16 @@
 
 ## less projects.txt
 
-| Project | What it does | Stack | Status |
+| Project | What it does | Stack | 
 |---|---|---|---|
-| ⌨️ [**Python_Keylogger**](https://github.com/netromacer/Python_Keylogger) | Simple Keylogger made in Python | `Python` | Completed |
-| 📶 [**ReconDeck**](https://github.com/netromacer/ReconDeck) | Portable WiFi scanner/cracker that runs Kali CLI with Aircrack-ng | `Kali` `Aircrack-ng` `Bash` | In progress |
+| ⌨️ [**Python_Keylogger**](https://github.com/netromacer/Python_Keylogger) | Simple Keylogger made in Python | `Python` |
 
 ## find / -exec fun
 
 - 🏴 **CTFs**: playing and writing up challenges
 - 🖥️ **Home lab**: vulnerable VMs, networks and break-it-then-fix-it experiments
 - 📝 **Write-ups**: notes on labs and machines I've worked through
-- 🎯 **Platforms**: [Hack The Box](https://app.hackthebox.com/) · [TryHackMe](https://tryhackme.com/) · [PortSwigger Academy](https://portswigger.net/web-security)
+- 🎯 **Platforms**: [Hack The Box](https://app.hackthebox.com/) · [TryHackMe](https://tryhackme.com/)
 
 <div align="center">
 
