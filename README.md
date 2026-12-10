@@ -41,7 +41,7 @@
 ## less projects.txt
 
 | Project | What it does | Stack | 
-|---|---|---|---|
+|---|---|---|
 | ⌨️ [**Python_Keylogger**](https://github.com/netromacer/Python_Keylogger) | Simple Keylogger made in Python | `Python` |
 
 ## find / -exec fun
